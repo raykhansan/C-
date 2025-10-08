@@ -1,0 +1,15 @@
+# ninja log v6
+977	1128	1746888126799546380	DataS	93f8dc713ca6ae0f
+2	478	1746854021928240819	CMakeFiles/DataS.dir/auto.cpp.o	a1d256d69d0cc62f
+1	726	1746628213187806012	CMakeFiles/DataS.dir/linked.cpp.o	7b664cf80ccd8046
+4	977	1746888125826173699	CMakeFiles/DataS.dir/xor.cpp.o	c632cd423285ba6c
+1	72	1746939125965766815	build.ninja	aae062799b5c7c9b
+0	646	1746799814531790198	CMakeFiles/DataS.dir/encrypt.cpp.o	baf5b9bdcd13e44c
+0	597	1746626336746184790	CMakeFiles/DataS.dir/pointer.cpp.o	77b4bd8349d40471
+0	690	1746601574971522439	CMakeFiles/DataS.dir/calendar.cpp.o	3a99bd3db3c9cfb3
+3	657	1746632583342967664	CMakeFiles/DataS.dir/node.cpp.o	649ef94684456d68
+1	629	1746590335797434796	CMakeFiles/DataS.dir/stack.cpp.o	2879355ff7a46526
+4	721	1746590806822781913	CMakeFiles/DataS.dir/stack2.cpp.o	5461b9cee4e44630
+2	670	1746591045231996268	CMakeFiles/DataS.dir/queue.cpp.o	b31e8b2ab468711
+10	736	1746632371298667789	CMakeFiles/DataS.dir/library.cpp.o	c198e32f9dcb31f2
+1	695	1746592352881637289	CMakeFiles/DataS.dir/enqueue.cpp.o	4221ebefd8d96224

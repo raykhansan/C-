@@ -1,0 +1,4 @@
+TABLE students
+COLUMNS int id string name int age
+ROW 1 Alice 25
+ROW 2 Bella 23

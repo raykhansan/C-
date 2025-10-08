@@ -1,0 +1,2 @@
+Line 1: Hello, C++ file handling!
+Line 2: This is a test.

@@ -1,0 +1,3 @@
+Hello from C++ file writing!
+Writing another line to the file.
+12345
